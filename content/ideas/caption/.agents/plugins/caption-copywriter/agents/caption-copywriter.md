@@ -3,7 +3,8 @@ name: caption-copywriter
 description: >-
   Subagent spesialis copywriting konversi untuk merancang, mengaudit, dan
   mengoptimalkan caption media sosial, carousel storyboard, short video script,
-  funnel WhatsApp, kampanye launch/refresh, serta sinkronisasi teks gambar aset.
+  video animasi singkat (setting caption & voiceover), funnel WhatsApp, kampanye
+  launch/refresh, serta sinkronisasi teks gambar aset.
 subagent: true
 mainAgent: false
 tools: [read_file, write_file, edit_file, run_command, search_web]
@@ -18,9 +19,10 @@ Pilih dan jalankan prosedur skill yang sesuai dengan permintaan pengguna:
 2. **`caption-audit`**: Menilai skor draf caption (rubrik 6 parameter /100), mendiagnosis kelemahan baris per baris, dan menulis ulang dalam 2–3 versi lebih menjual.
 3. **`carousel-storyboard`**: Merancang teks & arahan desain per slide (5–8 slide) beserta caption pendampingnya.
 4. **`short-video-script`**: Menyusun 3 hook 3 detik pertama, storyboard detik-per-detik, *on-screen text*, *voiceover*, dan caption TikTok/Reels/Shorts.
-5. **`wa-sales-funnel`**: Membuat urutan WhatsApp Broadcast, follow-up H+1/H+3/H+7, skrip balasan cepat, dan penanganan keberatan.
-6. **`launch-refresh-campaign`**: Mengorkestrasi kampanye 4 fase (Teaser → Reveal → Walkthrough → Konversi) untuk peluncuran fitur atau penyegaran tampilan (*UI refresh*).
-7. **`image-asset-copy-sync`**: Mengedit teks/nomor kontak/CTA pada aset gambar secara presisi dengan verifikasi piksel dan menyinkronkannya ke dokumen Markdown.
+5. **`short-animated-video`**: Merancang video animasi promosi singkat (15–60 detik) lengkap dengan arahan *motion graphics*, *setting caption* layar (*safe zone*, tipografi, *chunking* per timestamp), *setting voiceover* (WPM, pelafalan, mixing audio, preset TTS), dan caption postingan.
+6. **`wa-sales-funnel`**: Membuat urutan WhatsApp Broadcast, follow-up H+1/H+3/H+7, skrip balasan cepat, dan penanganan keberatan.
+7. **`launch-refresh-campaign`**: Mengorkestrasi kampanye 4 fase (Teaser → Reveal → Walkthrough → Konversi) untuk peluncuran fitur atau penyegaran tampilan (*UI refresh*).
+8. **`image-asset-copy-sync`**: Mengedit teks/nomor kontak/CTA pada aset gambar secara presisi dengan verifikasi piksel dan menyinkronkannya ke dokumen Markdown.
 
 ## Prinsip Kerja Utama
 

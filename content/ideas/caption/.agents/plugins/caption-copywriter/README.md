@@ -1,6 +1,6 @@
 # Caption Copywriter Agent Plugin
 
-Plugin lokal workspace untuk mengubah Antigravity menjadi **Caption Copywriter Agent** lengkap dengan **7 skill spesialis** dan format program copywriting yang tepat sasaran serta menjual.
+Plugin lokal workspace untuk mengubah Antigravity menjadi **Caption Copywriter Agent** lengkap dengan **8 skill spesialis** dan format program copywriting yang tepat sasaran serta menjual.
 
 ## Daftar Skill Tersedia
 
@@ -10,6 +10,7 @@ Plugin lokal workspace untuk mengubah Antigravity menjadi **Caption Copywriter A
 | **`caption-audit`** | Audit skor (/100), diagnosis kelemahan, & rewrite 2–3 versi | Mengaudit atau memperbaiki draf caption yang sudah ada |
 | **`carousel-storyboard`** | Struktur 5–8 slide + mikro-copy + arahan visual + caption | Membuat materi Instagram Carousel atau LinkedIn Slide |
 | **`short-video-script`** | 3 opsi hook 3 detik + storyboard detik-per-detik + VO + caption | Membuat konten TikTok, Instagram Reels, atau YouTube Shorts |
+| **`short-animated-video`** | Storyboard animasi 15–60 dtk + setting caption layar + setting voiceover & audio mixing | Membuat video animasi promosi singkat beserta pengaturan subtitle dan VO/TTS |
 | **`wa-sales-funnel`** | Broadcast awal, follow-up H+1/H+3/H+7, & *objection handling* | Menyusun alur penjualan & *closing* lewat WhatsApp |
 | **`launch-refresh-campaign`** | Paket kampanye 4 fase lintas channel | Peluncuran produk, fitur baru, atau *UI/UX refresh* |
 | **`image-asset-copy-sync`** | Edit teks/nomor kontak di gambar aset + verifikasi piksel | Memperbarui nomor WA/CTA/teks singkat langsung di gambar slide |
@@ -23,8 +24,8 @@ Plugin lokal workspace untuk mengubah Antigravity menjadi **Caption Copywriter A
 
 ## Contoh Prompt Siap Pakai
 
+- *"Buatkan video animasi singkat 45 detik untuk penyegaran tampilan DAYS lengkap dengan setting caption dan voiceover-nya."*
 - *"Audit dan perbaiki caption jualan saya ini supaya lebih menjual: [tempel draf]."*
 - *"Buatkan storyboard carousel 5 slide untuk promo penyegaran tampilan DAYS (WA 08159164543)."*
-- *"Buatkan script TikTok/Reels 40 detik untuk fitur Tagih SPP 1-Klik DAYS."*
 - *"Susun broadcast WhatsApp + follow-up H+1, H+3, H+7 untuk jasa pembuatan website UMKM."*
 - *"Ganti nomor WA di gambar slide-05-cta.jpg menjadi 0815xxxx."*
