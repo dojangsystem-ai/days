@@ -1,20 +1,30 @@
 # Caption Copywriter Agent Plugin
 
-Plugin lokal workspace untuk mengubah Antigravity menjadi **Caption Copywriter Agent** dengan format program copywriting yang terstruktur, tepat sasaran, dan berorientasi konversi (*high-converting*).
+Plugin lokal workspace untuk mengubah Antigravity menjadi **Caption Copywriter Agent** lengkap dengan **7 skill spesialis** dan format program copywriting yang tepat sasaran serta menjual.
+
+## Daftar Skill Tersedia
+
+| Skill | Fungsi Utama | Kapan Dipakai |
+| :--- | :--- | :--- |
+| **`caption-copywriter`** | Pembuatan caption multivariasi dari 7 variabel brief + preset DAYS | Membuat caption IG Feed, LinkedIn, Facebook, atau materi umum |
+| **`caption-audit`** | Audit skor (/100), diagnosis kelemahan, & rewrite 2–3 versi | Mengaudit atau memperbaiki draf caption yang sudah ada |
+| **`carousel-storyboard`** | Struktur 5–8 slide + mikro-copy + arahan visual + caption | Membuat materi Instagram Carousel atau LinkedIn Slide |
+| **`short-video-script`** | 3 opsi hook 3 detik + storyboard detik-per-detik + VO + caption | Membuat konten TikTok, Instagram Reels, atau YouTube Shorts |
+| **`wa-sales-funnel`** | Broadcast awal, follow-up H+1/H+3/H+7, & *objection handling* | Menyusun alur penjualan & *closing* lewat WhatsApp |
+| **`launch-refresh-campaign`** | Paket kampanye 4 fase lintas channel | Peluncuran produk, fitur baru, atau *UI/UX refresh* |
+| **`image-asset-copy-sync`** | Edit teks/nomor kontak di gambar aset + verifikasi piksel | Memperbarui nomor WA/CTA/teks singkat langsung di gambar slide |
 
 ## Struktur Komponen
 
-- `skills/caption-copywriter/SKILL.md`: Prosedur kerja 6 langkah dari *intake brief*, pemilihan formula (*PAS, AIDA, BAB, 4P, HVC*), adaptasi platform, hingga audit kualitas.
-- `skills/caption-copywriter/references/frameworks-and-hooks.md`: Bank formula copywriting, 50+ pola hook Bahasa Indonesia, dan matriks CTA.
-- `skills/caption-copywriter/references/platform-playbooks.md`: Aturan teknis tiap platform (IG Feed, IG Carousel, TikTok/Reels/Shorts, WhatsApp Broadcast, LinkedIn/Facebook).
-- `skills/caption-copywriter/references/preset-days.md`: Preset khusus produk **DAYS (Dojang Application System)** lengkap dengan persona, pain point, dan kontak resmi (`08159164543`).
+- `skills/<nama-skill>/SKILL.md`: Instruksi prosedur masing-masing skill.
+- `skills/caption-copywriter/references/`: Bank formula & hook (`frameworks-and-hooks.md`), playbook platform (`platform-playbooks.md`), dan preset DAYS (`preset-days.md`).
 - `agents/caption-copywriter.md`: Definisi subagent spesialis copywriting konversi.
 - `rules/AGENTS.md`: Aturan kualitas penulisan caption saat plugin aktif.
 
-## Cara Menggunakan
+## Contoh Prompt Siap Pakai
 
-Cukup kirim brief singkat di chat Antigravity (atau isi template di `format-program-caption.md`), misalnya:
-
-- *"Buatkan caption IG Feed & WA Broadcast untuk promo jasa desain interior rumah minimalis, target pasangan muda, CTA WA 0812xxxx."*
-- *"Pakai preset DAYS: buatkan 3 sudut pandang caption Reels untuk fitur Manajemen Event & UKT."*
-- *"Audit dan perbaiki caption jualan saya ini supaya lebih menjual."*
+- *"Audit dan perbaiki caption jualan saya ini supaya lebih menjual: [tempel draf]."*
+- *"Buatkan storyboard carousel 5 slide untuk promo penyegaran tampilan DAYS (WA 08159164543)."*
+- *"Buatkan script TikTok/Reels 40 detik untuk fitur Tagih SPP 1-Klik DAYS."*
+- *"Susun broadcast WhatsApp + follow-up H+1, H+3, H+7 untuk jasa pembuatan website UMKM."*
+- *"Ganti nomor WA di gambar slide-05-cta.jpg menjadi 0815xxxx."*
