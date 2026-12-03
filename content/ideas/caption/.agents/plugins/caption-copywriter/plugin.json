@@ -1,0 +1,12 @@
+{
+  "name": "caption-copywriter",
+  "displayName": "Caption Copywriter Agent",
+  "version": "1.0.0",
+  "description": "Agent dan format program copywriting terstruktur untuk menghasilkan caption media sosial, carousel, short video, dan broadcast penjualan yang tepat sasaran serta menjual (mendukung produk umum dan preset DAYS).",
+  "author": "DAYS Content & System Engineering",
+  "suggestedPrompts": [
+    "Buatkan 3 variasi caption Instagram Carousel untuk produk [nama produk] dengan target [audiens] dan CTA ke WhatsApp 08159164543.",
+    "Gunakan preset DAYS: buatkan script & caption TikTok/Reels 45 detik untuk promosi fitur Tagih SPP 1-Klik bagi owner dojang.",
+    "Audit dan tulis ulang caption berikut agar hook lebih tajam, fokus ke benefit, dan CTA lebih menjual: [tempel draf caption]."
+  ]
+}
