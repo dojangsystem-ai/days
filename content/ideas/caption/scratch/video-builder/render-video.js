@@ -62,22 +62,45 @@ function drawGlowCard(ctx, x, y, w, h, radius, glowColor = "rgba(34, 211, 238, 0
   ctx.restore();
 }
 
-function drawBadge(ctx, text, cx, cy, bgColor, textColor, fontSize = 28, alpha = 1) {
+function drawBadge(ctx, text, cx, cy, bgColor, textColor, fontSize = 28, alpha = 1, iconType = null) {
   ctx.save();
   ctx.globalAlpha = alpha;
   ctx.font = `bold ${fontSize}px "Segoe UI", Arial, sans-serif`;
   const metrics = ctx.measureText(text);
   const padX = 28;
-  const bw = metrics.width + padX * 2;
+  const iconSpace = iconType ? 34 : 0;
+  const bw = metrics.width + padX * 2 + iconSpace;
   const bh = fontSize + 24;
   ctx.fillStyle = bgColor;
   ctx.beginPath();
   ctx.roundRect(cx - bw / 2, cy - bh / 2, bw, bh, bh / 2);
   ctx.fill();
+
+  if (iconType) {
+    const ix = cx - bw / 2 + padX + 10;
+    const iy = cy;
+    ctx.strokeStyle = textColor;
+    ctx.lineWidth = 3.5;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    if (iconType === "cross") {
+      ctx.moveTo(ix - 7, iy - 7);
+      ctx.lineTo(ix + 7, iy + 7);
+      ctx.moveTo(ix + 7, iy - 7);
+      ctx.lineTo(ix - 7, iy + 7);
+    } else if (iconType === "check") {
+      ctx.moveTo(ix - 8, iy);
+      ctx.lineTo(ix - 2, iy + 7);
+      ctx.lineTo(ix + 9, iy - 6);
+    }
+    ctx.stroke();
+  }
+
   ctx.fillStyle = textColor;
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  ctx.fillText(text, cx, cy + 1);
+  ctx.fillText(text, cx + iconSpace / 2, cy + 1);
   ctx.restore();
 }
 
@@ -339,7 +362,7 @@ async function main() {
       const off = (s1Img.width - crop) / 2;
       drawRoundedImage(ctx, s1Img, frameX + 8, frameY + 8, frameSize - 16, frameSize - 16, 30, off, off, crop, crop);
 
-      drawBadge(ctx, "KELOLA DOJANG MAKIN RINGAN", W / 2, 1315, "rgba(250, 204, 21, 0.18)", "#FACC15", 26, clamp((t - 0.5) / 0.3));
+      drawBadge(ctx, "SEGAR • RAPI • MUDAH DIPAKAI", W / 2, 1315, "rgba(250, 204, 21, 0.18)", "#FACC15", 26, clamp((t - 0.5) / 0.3));
     } else if (t < tS3a) {
       // SCENE 2: Pain Point
       const dur = tS3a - tS2;
@@ -365,12 +388,12 @@ async function main() {
 
       // Animated pain badges
       const pains = [
-        { delay: 0.4, text: "✖  Bingung Cari Menu Saat Latihan", y: 1220 },
-        { delay: 1.8, text: "✖  Kwitansi SPP & Absen Manual", y: 1290 }
+        { delay: 0.4, text: "Bingung Cari Menu Saat Latihan", y: 1220 },
+        { delay: 1.8, text: "Kwitansi SPP & Absen Manual", y: 1290 }
       ];
       for (const item of pains) {
         const a = clamp((lt - item.delay) / 0.25);
-        if (a > 0) drawBadge(ctx, item.text, W / 2, item.y, "rgba(239, 68, 68, 0.22)", "#FCA5A5", 26, a);
+        if (a > 0) drawBadge(ctx, item.text, W / 2, item.y, "rgba(239, 68, 68, 0.22)", "#FCA5A5", 26, a, "cross");
       }
     } else if (t < tS4) {
       // SCENE 3: Kinetic UI Showcase (3 zoomed feature regions from slide-03-solution.jpg)
@@ -470,12 +493,12 @@ async function main() {
       drawRoundedImage(ctx, s4Img, frameX + 8, frameY + 8, frameSize - 16, frameSize - 16, 30, off, off, cw, cw);
 
       const checks = [
-        { delay: 0.2, text: "✔  Menu Penting Langsung Terlihat", y: 1215 },
-        { delay: 1.5, text: "✔  Mudah Dipelajari Admin Baru", y: 1285 }
+        { delay: 0.2, text: "Menu Penting Langsung Terlihat", y: 1215 },
+        { delay: 1.5, text: "Mudah Dipelajari Admin Baru", y: 1285 }
       ];
       for (const ch of checks) {
         const a = clamp((lt - ch.delay) / 0.25);
-        if (a > 0) drawBadge(ctx, ch.text, W / 2, ch.y, "rgba(16, 185, 129, 0.2)", "#6EE7B7", 26, a);
+        if (a > 0) drawBadge(ctx, ch.text, W / 2, ch.y, "rgba(16, 185, 129, 0.2)", "#6EE7B7", 26, a, "check");
       }
     } else {
       // SCENE 5: End-Card CTA
