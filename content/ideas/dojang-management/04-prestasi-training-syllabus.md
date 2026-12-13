@@ -38,6 +38,18 @@ flowchart LR
 
 Fokus pada efisiensi energi, pembacaan jarak (*distance control*), kecepatan kaki depan (*cut kick*), dan ketahanan taktik di bawah aturan skor *Best-of-3 Rounds*.
 
+![Ilustrasi Teknik & Taktik Kyorugi Prestasi](assets/kyorugi-tactical-drills-illust.jpg)  
+*Gambar S.1: Visualisasi Taktik Kyorugi Prestasi — (1) Zona Jarak & Footwork, (2) Front-Leg Cut Kick ke Sensor PSS, dan (3) Angle Step-Out & Counter Dwi Chagi.*
+
+```mermaid
+flowchart TD
+    Z1["📏 Zona Jarak Luar (Outer Range)<br/>Bounce & Switch Stance (KYO-01)"] -->|Lawan Masuk| Z2{"⚔️ Baca Gerakan Lawan"}
+    Z2 -->|Lawan Angkat Kaki Belakang| CUT["🦵 Front-Leg Cut Kick (KYO-02)<br/>Kunci Jarak + Poin Body PSS"]
+    Z2 -->|Lawan Menyerang Terbuka| ANG["↗️ Angle Step-Out 45° + Counter<br/>Dwi Chagi / Head Kick (KYO-04)"]
+    Z2 -->|Jarak Terlalu Rapat| CLN["🔄 Clinch Management<br/>Push-to-Head / Exit Step (KYO-04)"]
+    CUT & ANG --> CMB["🔥 Boundary Pressure<br/>Double & Triple Combination (KYO-03)"]
+```
+
 | Kode Modul | Nama Materi & Drill | Fase | Set × Repetisi / Durasi | Target RPE | Tujuan Taktis |
 | :--- | :--- | :---: | :--- | :---: | :--- |
 | `KYO-01` | **Dynamic Step & Distance Control** (*in-out bounce*, *switch stance*, *angle step*) | GPP–SPP | 4 set × 3 menit (rest 60 dtk) | 6 | Menjaga jarak aman di luar jangkauan lawan dan masuk seketika saat celah terbuka. |
@@ -46,11 +58,45 @@ Fokus pada efisiensi energi, pembacaan jarak (*distance control*), kecepatan kak
 | `KYO-04` | **Counter-Attack & Clinch Escape** (*dwi chagi* balik, *push-to-head*, keluar *clinch*) | SPP–PCP | 4 set × 2 menit (partner pad) | 8 | Mengonversi serangan lawan menjadi poin balik tanpa terkena *gam-jeom*. |
 | `KYO-05` | **Tactical Round Simulation (Best-of-3)** (unggul 2 poin, tertinggal 30 dtk akhir, *Golden Point*) | PCP | 3 ronde × 2 menit (rest 60 dtk) | 9 | Melatih pengambilan keputusan di bawah kelelahan tinggi dan tekanan skor. |
 
+#### Rincian Teknik & Metode Latihan Kyorugi
+
+1. **`KYO-01` — Dynamic Step & Distance Control**
+   - **Teknik Eksekusi:** Jaga berat badan terbagi 50/50 di atas bantalan telapak kaki (*ball of foot*), lutut sedikit menekuk (±15–20°), dan tangan di posisi *closed guard* depan dada. Lakukan *in-out bounce* pendek (5–10 cm) tanpa melompat tinggi, diselingi *switch stance* cepat atau *angle step* 45° keluar dari garis serang lawan.
+   - **Metode Latihan (*Shadow Mirror & Cone Reaction*):** Berpasangan saling berhadapan di kotak 3×3 meter tanpa menendang; Atlet A bertindak sebagai pengatur jarak, Atlet B menjaga jarak tetap 1,5 lengan (*mirroring*) selama 3 menit per set.
+   - **Kesalahan Umum & Koreksi:** *Kaki menapak tumit (flat-footed)* atau langkah terlalu lebar sehingga telat menghindar → koreksi dengan menempelkan pita pembatas langkah dan *cue* "pantul senyap".
+
+2. **`KYO-02` — Front-Leg Cut Kick & Sensor Trigger**
+   - **Teknik Eksekusi:** *Chamber* lutut kaki depan setinggi pinggang terlebih dahulu sambil memutar pinggul penumpu 45°, lalu dorong telapak kaki/tumit lurus ke area sensor *hogu* (*yop/miro chagi*) dengan kaki penumpu meluncur maju (*sliding pivot*).
+   - **Metode Latihan (*Resistance Band + Target Pad Trigger*):** Gunakan *elastic band* ringan di pergelangan kaki untuk fase GPP (menguatkan *hip flexor*), lalu transisi ke *reactive target pad* di fase SPP di mana atlet menendang seketika saat pemegang pad menggerakkan bahu maju.
+   - **Kesalahan Umum & Koreksi:** Tubuh condong terlalu jauh ke belakang sehingga daya dorong ke sensor PSS lemah → jaga bahu tetap sejajar garis pinggul saat kontak.
+
+3. **`KYO-03` — Double & Triple Combination Kick**
+   - **Teknik Eksekusi:** Eksekusi tendangan pertama sebagai pengumpan (mis. *cut kick* atau *dollyo* rendah), lalu langsung putar pinggul tanpa menjatuhkan kaki sepenuhnya (*re-chamber* di udara) untuk menyambung *narae chagi* atau tendangan kepala (*olgul dollyo*) di sisi berlawanan.
+   - **Metode Latihan (*Boundary Ladder Pad Drill*):** Pemegang 2 target pad mundur bertahap menuju garis batas matras; atlet wajib menyelesaikan 3 rangkaian tendangan beruntun sebelum kaki menyentuh garis merah batas arena.
+   - **Kesalahan Umum & Koreksi:** Kehilangan keseimbangan saat transisi tendangan ke-2 ke ke-3 → perbaiki dengan penguatan *core anti-rotation* (`PHY-05`).
+
+4. **`KYO-04` — Counter-Attack & Clinch Escape**
+   - **Teknik Eksekusi:** Saat lawan masuk terlalu dekat (*clinch*), kunci bahu/siku secara legal tanpa memegang (*no-grabbing*), ciptakan ruang setengah langkah dengan dorongan bahu + *step-out* 45°, lalu lepaskan *dwi chagi* (tendangan belakang memutar) atau *crescent/axe kick* pendek ke area kepala.
+   - **Metode Latihan (*Situational Partner Pressure*):** Partner melakukan *rush-in* dengan pelindung dada; atlet dilatih 2 detik untuk keluar sudut dan mengeksekusi *counter* bersih tanpa jatuh (menghindari *gam-jeom*).
+
+5. **`KYO-05` — Tactical Round Simulation (Best-of-3)**
+   - **Teknik & Metode Latihan (*Scenario-Based Scoring*):** Menggunakan terminal scoring digital `DAYS Coach` (`/scoring`), pelatih menetapkan skenario khusus tiap ronde: **Ronde 1** (fase baca & unggul 2 poin), **Ronde 2** (tertinggal 3 poin di 30 detik terakhir — wajib serangan progresif), dan **Ronde 3** (*Golden Point / sudden death* dengan fokus 1 poin bersih).
+
 ---
 
 ### Pilar 2: Poomsae Prestasi (Recognized & Freestyle)
 
 Fokus pada akurasi sudut (*accuracy*), keseimbangan (*balance*), pelepasan tenaga (*power & speed dynamics*), dan ritme pernapasan.
+
+![Ilustrasi Biomekanika Poomsae & Strength Conditioning](assets/poomsae-and-sc-biomechanics-illust.jpg)  
+*Gambar S.2: Visualisasi Biomekanika Poomsae & S&C — (1) Ekstensi Yop Chagi >110° dengan Sumbu Vertikal, (2) Distribusi Bobot Ap Kubi 60/40, dan (3) Plyometric Box Jump & Reactive Cone Agility.*
+
+```mermaid
+flowchart LR
+    P1["🧘 Persiapan (Inhale)<br/>Kuda-kuda Stabil & Napas Terkendali<br/>(POO-01)"] --> P2["💨 Transisi Halus<br/>Poros Pinggul Rendah, Tanpa Goyangan<br/>(POO-02)"]
+    P2 --> P3["💥 Titik Impak / Snap (Exhale)<br/>Kecepatan Maksimal + Kunci Otot 0.2 dtk<br/>(POO-03)"]
+    P3 --> P4["⚖️ Hold & Kontrol Akhir<br/>Stabilitas Tungkai & Fokus Mata<br/>(POO-04 / POO-05)"]
+```
 
 | Kode Modul | Nama Materi & Drill | Fase | Set × Repetisi / Durasi | Target RPE | Tujuan Teknis |
 | :--- | :--- | :---: | :--- | :---: | :--- |
@@ -60,11 +106,37 @@ Fokus pada akurasi sudut (*accuracy*), keseimbangan (*balance*), pelepasan tenag
 | `POO-04` | **Full Poomsae Under Fatigue** (eksekusi Taeguk 4–8 / Koryo–Taebaek setelah *sprint* 30 dtk) | PCP | 4 putaran × 1 jurus penuh | 8 | Menjaga ketenangan napas, stabilitas kuda-kuda, dan fokus saat detak jantung >165 bpm. |
 | `POO-05` | **Freestyle Acrobatic & Sync Drill** (*jumping multi-kick*, *spinning kick*, sinkronisasi tim) | SPP–PCP | 4 set × 6 eksekusi | 8 | Konsistensi pendaratan aman dan keseragaman sudut pada kategori *Pair/Team*. |
 
+#### Rincian Teknik & Metode Latihan Poomsae
+
+1. **`POO-01` — Stance Geometry & Weight Transfer**
+   - **Teknik Eksekusi:** Pada *Ap Kubi* (kuda-kuda depan), jaga lebar kaki selebar bahu, distribusi bobot **60% depan / 40% belakang**, lutut depan segaris ibu jari kaki, dan tulang belakang tegak lurus vertikal. Pada *Dwit Kubi* (kuda-kuda belakang), pertahankan rasio **30% depan / 70% belakang** dengan poros lutut belakang mengarah ke luar.
+   - **Metode Latihan (*Line-Tape Grid & Pause-Check*):** Tempelkan garis *tape* di lantai sebagai rel kaki; setiap transisi, tahan posisi selama 3 detik (*isometric pause*) sambil pelatih mengecek kesejajaran bahu dan pinggul (tidak naik-turun).
+
+2. **`POO-02` — Slow-Motion Yop Chagi & Balance Hold**
+   - **Teknik Eksekusi:** Putar kaki penumpu penuh **180°** menjauhi arah tendangan sebelum ekstensi penuh; sejajarkan bahu, pinggul, lutut, dan pisau kaki (*balnal*) pada sudut elevasi **> 110°** (khususnya pada Koryo, Keumgang, dan Pyongwon).
+   - **Metode Latihan (*Wall-Assist Isometric Hold*):** Ekstensi tendangan secara lambat (3 detik naik), tahan di puncak selama **5 detik** tanpa menekuk lutut penumpu, lalu tarik kembali (*re-chamber*) sebelum kaki diturunkan perlahan.
+
+3. **`POO-03` — Snap Power & Tempo Contrast**
+   - **Teknik Eksekusi:** Bedakan jelas antara gerakan perlahan bertenaga (*slow tension*, 5–8 detik seperti pada gerakan dorongan Keumgang/Taebaek) dengan gerakan *snap* eksplosif yang berhenti seketika (*kime* / penguncian sendi 0,2 detik saat *exhale*).
+   - **Metode Latihan (*Metronome & Segmental Breakdown*):** Pecah 1 Poomsae menjadi 3 segmen; latih dengan metronome/hitungan ketukan pelatih untuk menyamakan *timing* antar-atlet pada kategori *Pair* dan *Team*.
+
+4. **`POO-04` — Full Poomsae Under Fatigue**
+   - **Teknik & Metode Latihan (*Pre-Fatigue Precision*):** Atlet melakukan *high-knee sprint* atau *burpee* intens selama 30 detik hingga denyut jantung mencapai `> 165 bpm`, lalu diberi jeda 10 detik untuk mengatur napas dan langsung mengeksekusi 1 jurus wajib penuh di bawah penilaian `/poomsae` pada `DAYS Coach`.
+
+5. **`POO-05` — Freestyle Acrobatic & Sync Drill**
+   - **Teknik & Metode Latihan (*Mat-Crash Progression*):** Latih fase tolakan 2 kaki/1 kaki dan pendaratan lunak (*soft knee landing* ±30° fleksi) di atas matras tebal terlebih dahulu sebelum pindah ke matras pertandingan dengan musik koreografi berdurasi 90–100 detik.
+
 ---
 
 ### Pilar 3: Fisik & Strength Conditioning (S&C) Spesifik Beladiri
 
 Dirancang untuk membangun tenaga ledak tanpa menambah massa otot berlebih (menjaga atlet tetap masuk batas kelas berat badan).
+
+```mermaid
+flowchart LR
+    E1["🔋 Sistem ATP-PCr (Alactic)<br/>Durasi: 1–10 dtk · Intensitas: 95–100%<br/>Rest Ratio 1:6 – 1:10<br/>Modul: PHY-02, PHY-03"] --> E2["⚡ Sistem Glikolitik (Anaerobik)<br/>Durasi: 15–90 dtk · HR: 85–95% max<br/>Rest Ratio 1:2 – 1:3<br/>Modul: PHY-01, KYO-05"]
+    E2 --> E3["🫁 Sistem Oksidatif (Aerobik)<br/>Durasi: > 2 mnt · HR: 65–80% max<br/>Pemulihan Antar-Ronde<br/>Modul: GPP Base, BIO-01"]
+```
 
 | Kode Modul | Nama Materi & Drill | Disiplin | Set × Repetisi / Durasi | Target RPE | Fokus Biomedis |
 | :--- | :--- | :---: | :--- | :---: | :--- |
@@ -73,6 +145,12 @@ Dirancang untuk membangun tenaga ledak tanpa menambah massa otot berlebih (menja
 | `PHY-03` | **Agility Ladder & Visual Light Reaction** (reaksi warna/peluit pelatih) | Semua | 4 set × 45 dtk | 7 | Memangkas waktu reaksi visual (*reaction time*) di bawah 250 ms. |
 | `PHY-04` | **ACL & Ankle Injury Prevention** (*Nordic hamstring*, *Copenhagen plank*, *single-leg RDL*) | Semua | 3 set × 10 reps/sisi | 6 | Proteksi sendi lutut & pergelangan kaki dari cedera saat *pivoting* dan mendarat. |
 | `PHY-05` | **Core Anti-Rotation & Balance** (*Pallof press*, *dead bug*, *hollow hold*) | Poomsae & Kyorugi | 3 set × 30–45 dtk | 6 | Transfer tenaga pinggul ke tendangan dan kestabilan tubuh saat kontak badan. |
+
+#### Metode Latihan & Aturan Progresi S&C
+1. **`PHY-01` (Anaerobic Conditioning):** Gunakan rasio kerja-istirahat **2:1** (`20 dtk` tendangan *dollyo* bergantian secepat mungkin pada *heavy bag* / pad, `10 dtk` *bounce* aktif) sebanyak 8 kali (= 4 menit/blok). Progresi: mulai 2 blok di awal SPP, naikkan ke 3 blok pada PCP.
+2. **`PHY-02` (Plyometric Power):** Wajib kualitas kontak tanah singkat (*ground contact time < 200 ms*). Istirahat penuh **90–120 detik** antar set agar sistem ATP-PCr pulih; hentikan set jika tinggi lompatan turun >10% (*fatigue cutoff*).
+3. **`PHY-03` (Reactive Agility):** Jangan gunakan pola hafalan terus-menerus; wajib ada **stimulus visual/auditori acak** (lampu warna, kartu angka, atau gerakan tangan pelatih) agar melatih *cognitive-motor coupling*.
+4. **`PHY-04` & `PHY-05` (Injury Shield & Core):** Ditempatkan sebagai blok pemanasan terstruktur (*pre-hab*, 15 menit awal) atau sesi mandiri di rumah; fokus pada kontrol eksentrik lambat (3 detik turun) untuk menguatkan tendon lutut dan stabilisator panggul.
 
 ---
 
