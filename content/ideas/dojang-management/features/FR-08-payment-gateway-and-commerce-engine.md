@@ -432,4 +432,4 @@ flowchart TD
 
 ## Navigasi Modul & Fitur
 
-[← FR-07: Pelatih & Freelance](FR-07-coach-and-freelance-management.md) | [Ikhtisar Sistem](../00-overview.md) | [Roadmap Produk →](../03-roadmap.md) | [Nilai & Monetisasi](../02-value-system-and-monetization.md)
+[← FR-07: Pelatih & Freelance](FR-07-coach-and-freelance-management.md) | [Ikhtisar Sistem](../00-overview.md) | [FR-09: Program Pelatihan Atlet →](FR-09-athlete-training-program-and-materials.md) | [Roadmap Produk →](../03-roadmap.md)

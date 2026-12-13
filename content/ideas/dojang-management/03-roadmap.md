@@ -14,7 +14,7 @@ estimated_effort: "8-12 weeks"
 # 🗺️ Roadmap Pengembangan Produk — DAYS
 
 > **Official Portal & Website:** [https://dojang.warsootech.com](https://dojang.warsootech.com)  
-> 📍 **Navigasi Cepat:** [🏠 Overview](00-overview.md) • [🏗️ 01-Arsitektur](01-architecture-and-techstack.md) • [💎 02-Nilai & Monetisasi](02-value-system-and-monetization.md) • [🗺️ 03-Roadmap](03-roadmap.md) • [⚡ Fitur (FR-01 s/d 06)](features/FR-01-user-authentication.md) • [📸 Showcase UI](modules/days-admin/SHOWCASE.md)
+> 📍 **Navigasi Cepat:** [🏠 Overview](00-overview.md) • [🏗️ 01-Arsitektur](01-architecture-and-techstack.md) • [💎 02-Nilai & Monetisasi](02-value-system-and-monetization.md) • [🗺️ 03-Roadmap](03-roadmap.md) • [⚡ Fitur (FR-01 s/d 09)](features/FR-01-user-authentication.md) • [📸 Showcase UI](modules/days-admin/SHOWCASE.md)
 
 Roadmap implementasi sistem **DAYS** dirancang secara bertahap untuk memaksimalkan kecepatan penetrasi pasar (*speed-to-market*), memvalidasi retensi pengguna dojang, dan mengeksekusi monetisasi melalui kejuaraan dan tata kelola federasi.
 
@@ -57,6 +57,10 @@ Target: Membuka keran pendapatan B2B via Turnamen & Sports Science, serta automa
   - Formulir kesiapan harian 5P (Tidur, Energi, Nyeri, Stres, Mental) & berat badan aktual.
   - Squad Readiness Board lampu lalu lintas (Hijau, Kuning, Merah) pada aplikasi Coach.
   - Log Session-RPE beban latihan dan riwayat cedera atlet.
+- [ ] **Program Pelatihan Atlet & Kurikulum Drill ([FR-09](features/FR-09-athlete-training-program-and-materials.md)):**
+  - Penyusunan program latihan, sesi mingguan, dan materi drill di aplikasi Coach.
+  - Penugasan program ke kelas/atlet dengan *Readiness Safety Guard* (adaptasi otomatis saat status Merah).
+  - Konsumsi materi program, checklist latihan, dan sinkronisasi *Session-RPE* di aplikasi Member (`/materials`).
 - [ ] **Payment Gateway & Multi-Commerce Integration ([FR-08](features/FR-08-payment-gateway-and-commerce-engine.md)):**
   - Penerimaan pembayaran otomatis via QRIS, Virtual Account (BCA, BRI, Mandiri), dan E-Wallet untuk iuran dojang, pendaftaran kejuaraan/UKT, serta merchandise fisik.
 - [ ] **Otomasi Sertifikat & Ujian (UKT Modul 2):**
