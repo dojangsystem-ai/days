@@ -1,3 +1,16 @@
+---
+title: "DAYS Member — Product Deck, Materi Belajar & Program Atlet"
+slug: "days-member-showcase"
+date: "2026-12-13"
+author: "System Architect Agent"
+tags: ["member", "athlete", "materials", "training-program", "prestasi", "days"]
+category: "Product Spec"
+status: "draft"
+priority: "P0"
+complexity: "High"
+estimated_effort: "3-4 weeks"
+---
+
 # 🥋 DAYS (Dojang Application System) Member — Official Marketing Kit & Product Deck
 
 > **Aplikasi Mobile Pribadi untuk Atlet & Murid Taekwondo**  
@@ -48,6 +61,7 @@ flowchart LR
     HOME --> MORE["Akses Lainnya"]
     MORE --> PAY["💳 Iuran"]
     MORE --> MAT["📚 Materi"]
+    MAT --> PRG["🏋️ Program Prestasi Saya (Roadmap)"]
     MORE --> RDY["💪 Kesiapan Atlet"]
     MORE --> EVT["🏆 Event"]
     MORE --> GAL["📸 Galeri"]
@@ -127,6 +141,17 @@ flowchart LR
 ![Materi Belajar](screenshots/mbr_05_materials.png)  
 *Gambar 5: Materi Belajar — akses kurikulum dan teknik kapan saja.*
 
+#### 🏋️ Perluasan Rencana: Tab "Program Saya" untuk Atlet Prestasi *(🚧 Roadmap — [FR-09](../../features/FR-09-athlete-training-program-and-materials.md))*
+
+Terhubung langsung dengan penugasan pelatih dari `DAYS Coach` dan [Silabus Atlet Prestasi](../../04-prestasi-training-syllabus.md):
+
+| Komponen di Menu `/materials` | Fungsi untuk Atlet Prestasi | Terhubung ke |
+| :--- | :--- | :--- |
+| **Menu Latihan Harian / Mingguan** | Menampilkan daftar drill dari pelatih (mis. `KYO-01` s/d `KYO-05`, `POO-01` s/d `POO-05`, `PHY-01` s/d `PHY-05`), target set/repetisi, waktu istirahat, dan video panduan. | `DAYS Coach` (`/programs`) |
+| **Checklist Sesi & Auto Session-RPE** | Tombol *"Tandai Sesi Selesai"* setelah latihan di dojang maupun sesi mandiri di rumah; otomatis mencatat durasi & skala usaha (`Session-RPE`) ke grafik beban latihan. | `/readiness` |
+| **Mode Adaptasi Keselamatan** | Jika skor Readiness 5P pagi hari berada di zona 🟡 atau 🔴, menu drill berat otomatis disesuaikan menjadi instruksi pemulihan/mobilitas/rehab dari pelatih. | `/readiness` |
+| **Rapor Biomotor & VO2Max** | Menampilkan perbandingan hasil tes fisik awal (*baseline*) vs terbaru (`VO2Max`, `FSKT-10s`, `Vertical Jump`, `T-Test`, `Body Fat %`) dan zona aman beban kerja (`ACWR`). | `/physical-history` |
+
 ---
 
 ## 6. 💪 Athlete Readiness — Kesiapan & Performa Atlet
@@ -143,6 +168,7 @@ Fitur unggulan untuk atlet kompetitif. Data dikirim ke pelatih sehingga program 
 | **Laporan Nyeri/Cedera** | Bagian tubuh, skala nyeri, status pemulihan | ✅ |
 | **Nutrisi & Hidrasi** | Air, jam tidur, kepatuhan diet, modalitas recovery | ✅ |
 | **Rekap Tanding** | Lawan, hasil, skor, catatan taktik | ✅ |
+| **Asesmen Biomotor Prestasi *(Roadmap FR-09)*** | Grafik tren `VO2Max`, `FSKT`, *Power*, *Agility*, `Body Fat %`, & status `ACWR` (diinput pelatih) | ✅ *(Read-Only Atlet)* |
 
 **Indikator Kesiapan:**
 - 🟢 **≥ 80%** — Prima, siap sparring intensif.
@@ -200,6 +226,8 @@ Fitur unggulan untuk atlet kompetitif. Data dikirim ke pelatih sehingga program 
 
 Rute berikut sudah disiapkan namun masih menampilkan halaman *placeholder*: **UKT** (`/ukt`), **Turnamen** (`/tournaments`), dan **Sertifikat** (`/certificates`). Fitur ini direncanakan terhubung dengan modul Executive (hasil UKT, e-sertifikat QR, dan result book). **Jangan dipromosikan sebagai fitur siap pakai.**
 
+Selain itu, fitur **Program Pelatihan Atlet Prestasi** ([FR-09](../../features/FR-09-athlete-training-program-and-materials.md) & [Silabus Prestasi](../../04-prestasi-training-syllabus.md)) direncanakan sebagai perluasan tab **"Program Saya"** pada rute `/materials` yang terintegrasi dengan `/readiness`. **Status masih Roadmap (FR-09), belum Live.**
+
 ---
 
 ## 📊 Matriks Fitur Member
@@ -211,6 +239,7 @@ Rute berikut sudah disiapkan namun masih menampilkan halaman *placeholder*: **UK
 | **Jadwal** | Jadwal latihan personal | ✅ Live |
 | **Keuangan** | Iuran bulanan, tagihan event, verifikasi, kwitansi digital, riwayat | ✅ Live |
 | **Belajar** | Materi & kurikulum | ✅ Live |
+| **Program Atlet Prestasi** | Menu latihan harian, drill Kyorugi/Poomsae/S&C, checklist, auto Session-RPE, & rapor biomotor (`VO2Max`, `FSKT`, `ACWR`) | 🚧 Roadmap ([FR-09](../../features/FR-09-athlete-training-program-and-materials.md)) |
 | **Performa Atlet** | Kesiapan 5P, berat badan, beban latihan, cedera, nutrisi, rekap tanding | ✅ Live |
 | **Event** | Jelajah, pendaftaran, riwayat | ✅ Live |
 | **Komunikasi** | Inbox, galeri momen | ✅ Live |

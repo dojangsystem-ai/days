@@ -148,6 +148,7 @@ Seluruh spesifikasi sistem DAYS dirancang secara modular dan dapat ditelusuri me
 | **FR-07** | [Manajemen Pelatih & Honor Sesi](features/FR-07-coach-and-freelance-management.md) | Spesifikasi Fitur | Pelatih tetap vs lepas, substitusi jadwal, dan honorarium pay-per-session. |
 | **FR-08** | [Payment Gateway & Multi-Commerce](features/FR-08-payment-gateway-and-commerce-engine.md) | Spesifikasi Fitur | Mesin transaksi terpadu untuk iuran, event/UKT, merchandise, dan auto-payout. |
 | **FR-09** | [Program Pelatihan Atlet & Drill](features/FR-09-athlete-training-program-and-materials.md) | Spesifikasi Fitur | Penyusunan program & materi drill di Coach App, eksekusi di Member App, & Readiness loop. |
+| **04** | [Silabus Pelatihan Atlet Prestasi](04-prestasi-training-syllabus.md) | Silabus & Seed Data | Periodisasi 12 minggu, 4 pilar drill (Kyorugi, Poomsae, S&C, Rehab), & JSON seed FR-09. |
 | **UI** | [Showcase Visual DAYS Admin](modules/days-admin/SHOWCASE.md) | Bukti Antarmuka | Galeri screenshot dan interaksi modul manajemen klub operasional. |
 | **03** | [Roadmap Pengembangan Produk](03-roadmap.md) | Rencana Rilis | MVP Milestone, Phase 1 (Turnamen/Sports Science), & Phase 2 (Skala). |
 

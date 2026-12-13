@@ -1,3 +1,16 @@
+---
+title: "DAYS Coach — Product Deck, Kurikulum & Program Pelatihan Atlet"
+slug: "days-coach-showcase"
+date: "2026-12-13"
+author: "System Architect Agent"
+tags: ["coach", "curriculum", "training-program", "prestasi", "days"]
+category: "Product Spec"
+status: "draft"
+priority: "P0"
+complexity: "High"
+estimated_effort: "3-4 weeks"
+---
+
 # 🥋 DAYS (Dojang Application System) Coach — Official Marketing Kit & Product Deck
 
 > **Aplikasi Mobile Pelatih (Sabeum) untuk Melatih, Menilai, dan Membina Atlet**  
@@ -46,6 +59,7 @@ flowchart TD
     DASH --> D["🥊 Scoring"]
     DASH --> E["📝 Evaluasi"]
     DASH --> F["📚 Kurikulum"]
+    DASH --> G["🏋️ Program Prestasi (Roadmap)"]
     D --> D1["Kyorugi"]
     D --> D2["Poomsae"]
     D --> D3["Kyukpa"]
@@ -181,6 +195,22 @@ Pelatih melihat data yang dicatat atlet di aplikasi Member dan memberi tindakan.
 
 ---
 
+## 7A. 🏋️ Program & Silabus Pelatihan Atlet Prestasi *(🚧 Roadmap — [FR-09](../../features/FR-09-athlete-training-program-and-materials.md))*
+
+> **Route**: `/programs`, `/programs/templates`, `/programs/:id/assign` · **Referensi Silabus**: [Silabus Atlet Prestasi](../../04-prestasi-training-syllabus.md)
+
+Perluasan dari modul `/curriculum` (sabuk reguler) dan `/readiness` khusus untuk pembinaan **Atlet Prestasi** (Kyorugi, Poomsae, & S&C):
+
+* **Kloning Silabus 4 Pilar Prestasi:** Pelatih dapat langsung memakai *Master Template* dari [Silabus Atlet Prestasi](../../04-prestasi-training-syllabus.md) (Fase GPP, SPP, PCP, hingga Tapering H-7):
+  - **Kyorugi Prestasi (`KYO-01` s/d `KYO-05`):** *Footwork*, *Front-Leg Cut Kick* sensor PSS, kombinasi *counter*, hingga simulasi ronde *Best-of-3*.
+  - **Poomsae Prestasi (`POO-01` s/d `POO-05`):** Akurasi kuda-kuda, *balance hold*, kontras tempo, dan *freestyle acrobatic*.
+  - **Fisik & S&C (`PHY-01` s/d `PHY-05`):** *HIIT Tabata Kicking*, *plyometric*, reaksi visual, dan proteksi cedera ACL/ankle.
+* **Penugasan & Readiness Safety Guard:** Pelatih menugaskan program ke kelas prestasi atau atlet individual. Jika atlet berstatus 🟡 *Moderate* atau 🔴 *Red* di [Readiness Board](#5--readiness-board--kesiapan-atlet), sistem memberi peringatan otomatis untuk mengalihkan menu ke **Program Pemulihan / Rehab** (`MODIFIED_LIGHT` / `REHAB_OVERRIDE`).
+* **Pantau Kepatuhan & Training Load (AU):** Setiap atlet menyelesaikan sesi program di `DAYS Member`, skor `Session-RPE × Durasi` otomatis masuk ke `/readiness/member/:id`.
+* **Tes Parameter Fisik & Biomotor Berkala (`BIO-01` s/d `BIO-07`):** Pada `/readiness/member/:id` dan `/programs`, pelatih mencatat hasil evaluasi berkala (Minggu 1, 5, 9, 11) mencakup **VO2Max** (*Bleep Test* / *Yo-Yo IR1*), **FSKT-10s & FSKT-Multiple** (kecepatan & daya tahan tendangan), **Vertical Jump**, **Agility T-Test**, **Fleksibilitas (*Sit-and-Reach* / *Split*)**, **Body Fat %**, serta memantau **ACWR (*Acute:Chronic Workload Ratio*)** untuk mencegah cedera *overtraining* (peringatan otomatis jika `ACWR > 1.5`).
+
+---
+
 ## 8. ⚙️ Akun, Dojang & Dukungan
 
 > **Route**: `/settings`, `/settings/profile`, `/settings/password`, `/settings/dojang`, `/settings/points`, `/settings/support`, `/settings/testimonial`, `/inbox`
@@ -209,6 +239,7 @@ Pelatih melihat data yang dicatat atlet di aplikasi Member dan memberi tindakan.
 | **Pembinaan Atlet** | Readiness Board, Detail Atlet, Persetujuan Medis, Target Kelas | `/readiness*` |
 | **Penilaian** | Kyorugi, Poomsae, Kyukpa + Riwayat | `/scoring`, `/poomsae`, `/kyukpa` |
 | **Pengembangan** | Evaluasi, Kurikulum | `/evaluasi`, `/curriculum` |
+| **Program Prestasi *(Roadmap)*** | Silabus 4 Pilar (Kyorugi, Poomsae, S&C, Tapering), Assign Atlet, Readiness Guard, Tes Biomotor (`VO2Max`, `FSKT`, `ACWR`) | `/programs`, `/programs/templates`, `/readiness/member/:id` |
 | **Komunikasi** | Inbox, Jelajah | `/inbox`, `/explore` |
 | **Akun** | Profil, Password, Info Dojang, Support, Testimoni | `/settings/*` |
 

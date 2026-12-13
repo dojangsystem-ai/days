@@ -13,7 +13,7 @@ estimated_effort: "3-4 weeks"
 
 # FR-09: Program Pelatihan Atlet, Kurikulum Drill & Integrasi Beban Latihan
 
-> **Sistem:** DAYS ([dojang.warsootech.com](https://dojang.warsootech.com))
+> **Sistem:** DAYS ([dojang.warsootech.com](https://dojang.warsootech.com)) · **Silabus & Seed Data Prestasi:** [04-prestasi-training-syllabus.md](../04-prestasi-training-syllabus.md)
 
 Dokumen ini mendefinisikan spesifikasi fitur **Program Pelatihan Atlet & Materi Drill Terstruktur** pada ekosistem DAYS dengan pola **Producer–Consumer**:
 1. **Producer & Manager (`DAYS Coach`):** Pelatih menyusun materi/drill, merancang periodisasi program latihan (Kyorugi, Poomsae, Fisik/S&C, Pemulihan), menugaskan program ke kelas atau atlet spesifik, dan menyesuaikan intensitas secara otomatis berdasarkan status *Athlete Readiness 5P*.
@@ -78,6 +78,13 @@ Feature: Athlete Training Program, Drill Materials & Readiness Loop
     Given Super Admin atau Head Coach berada di menu "/training-templates" pada DAYS Admin
     When Admin mempublikasikan template "Kurikulum Dasar Sabuk Kuning - Geup 8" sebagai standar dojang
     Then seluruh pelatih tetap dan pelatih pengganti di semua lokasi cabang dapat mengkloning template tersebut di DAYS Coach tanpa menyusun materi dari nol
+
+  Scenario: Pelatih mencatat tes parameter fisik berkala (VO2Max & Biomotor) dan sistem mendeteksi lonjakan ACWR
+    Given pelatih membuka profil atlet "Bima" di "/readiness/member/:id" pada aplikasi DAYS Coach untuk Mid-Test Fase SPP
+    When pelatih memasukkan hasil Bleep Test (Level 11 Shuttle 6), FSKT-10s (23 tendangan), Vertical Jump (56.5 cm), dan Body Fat (10.4%)
+    Then sistem menghitung VO2Max terstandar secara otomatis di server dan menyimpannya ke riwayat asesmen atlet
+    And sistem menghitung ACWR mingguan atlet dari histori Session-RPE 28 hari terakhir
+    And jika ACWR melebihi ambang 1.5, sistem menampilkan peringatan "HIGH_LOAD_SPIKE" agar pelatih menurunkan volume minggu berikutnya
 ```
 
 ---
@@ -99,6 +106,8 @@ erDiagram
     athlete_program_assignments ||--o{ session_completion_logs : tracks
     training_sessions ||--o{ session_completion_logs : logs_for
     athlete_readiness_logs ||--o| session_completion_logs : correlates_with
+    member_profiles ||--o{ athlete_physical_assessments : evaluated_in
+    coach_profiles ||--o{ athlete_physical_assessments : records
 
     training_programs {
         uuid id PK
@@ -159,6 +168,27 @@ erDiagram
         integer calculated_load_au
         text athlete_feedback
         timestamp completed_at
+    }
+
+    athlete_physical_assessments {
+        uuid id PK
+        uuid member_id FK
+        uuid coach_id FK
+        string assessment_phase "PRE_TEST_GPP | MID_TEST_SPP | PRE_COMP_PCP | FINAL_TAPER"
+        date assessment_date
+        string vo2max_method "BLEEP_TEST | YOYO_IR1 | DIRECT_LAB"
+        float calculated_vo2max
+        integer fskt_10s_kicks
+        float fskt_decrement_pct
+        float vertical_jump_cm
+        float agility_t_test_sec
+        float sit_and_reach_cm
+        float side_split_floor_gap_cm
+        float stork_balance_sec
+        float body_fat_pct
+        integer resting_heart_rate_bpm
+        float acwr_ratio_snapshot
+        text coach_notes
     }
 ```
 
@@ -448,6 +478,101 @@ erDiagram
 
 ---
 
+### 4.6 `POST /api/v1/coach/athletes/{memberId}/physical-assessments`
+
+- **Deskripsi:** Pelatih mencatat hasil tes parameter fisik & biomotor berkala (VO2Max, FSKT, Power, Agility, Fleksibilitas, Body Fat %, RHR) dan sistem menghitung skor turunan (`calculated_vo2max`, `fskt_decrement_pct`, `acwr_ratio_snapshot`).
+- **Role:** `COACH`, `HEAD_COACH`
+- **Headers:**
+  - `Authorization: Bearer <jwt_access_token>`
+  - `Content-Type: application/json`
+
+#### Request Payload:
+```json
+{
+  "assessment_phase": "MID_TEST_SPP",
+  "assessment_date": "2026-12-13",
+  "vo2max_method": "BLEEP_TEST",
+  "bleep_level": 11,
+  "bleep_shuttle": 6,
+  "fskt_10s_kicks": 23,
+  "fskt_multi_total_kicks": 106,
+  "fskt_multi_best_set": 23,
+  "vertical_jump_cm": 56.5,
+  "agility_t_test_sec": 9.45,
+  "sit_and_reach_cm": 19.0,
+  "side_split_floor_gap_cm": 6.0,
+  "stork_balance_sec": 48.0,
+  "body_fat_pct": 10.4,
+  "resting_heart_rate_bpm": 54,
+  "coach_notes": "VO2Max meningkat signifikan; siap masuk fase PCP."
+}
+```
+
+#### Response Payloads:
+
+##### `201 Created`:
+```json
+{
+  "status": "success",
+  "message": "Asesmen parameter fisik atlet berhasil disimpan.",
+  "data": {
+    "assessment_id": "9f2301aa-44bc-41e2-9911-ab12cd34ef56",
+    "calculated_vo2max": 52.1,
+    "fskt_decrement_pct": 7.8,
+    "acwr_ratio_snapshot": 1.18,
+    "acwr_zone": "OPTIMAL",
+    "benchmark_status": {
+      "vo2max": "MEETS_PRESTASI_MIN",
+      "fskt_10s": "ABOVE_TARGET",
+      "body_fat": "IN_RANGE"
+    }
+  }
+}
+```
+
+##### `400 Bad Request`:
+```json
+{
+  "status": "error",
+  "code": "VALIDATION_ERROR",
+  "message": "Untuk metode BLEEP_TEST, bleep_level dan bleep_shuttle wajib diisi dengan nilai positif."
+}
+```
+
+---
+
+### 4.7 `GET /api/v1/member/physical-assessments/progress`
+
+- **Deskripsi:** Mengambil perbandingan hasil tes fisik awal (*baseline*) vs terbaru serta status beban kronis (`ACWR`) milik atlet yang sedang login di `DAYS Member`.
+- **Role:** `MEMBER`
+- **Headers:**
+  - `Authorization: Bearer <jwt_access_token>`
+
+#### Response Payload (`200 OK`):
+```json
+{
+  "status": "success",
+  "data": {
+    "latest_phase": "MID_TEST_SPP",
+    "acwr": {
+      "acute_load_7d_au": 2840,
+      "chronic_load_28d_avg_au": 2406,
+      "ratio": 1.18,
+      "zone": "OPTIMAL"
+    },
+    "metrics": {
+      "vo2max": { "baseline": 48.9, "current": 52.1, "unit": "ml/kg/min", "delta": "+3.2" },
+      "fskt_10s": { "baseline": 20, "current": 23, "unit": "kicks", "delta": "+3" },
+      "vertical_jump": { "baseline": 53.0, "current": 56.5, "unit": "cm", "delta": "+3.5" },
+      "agility_t_test": { "baseline": 9.9, "current": 9.45, "unit": "sec", "delta": "-0.45" },
+      "body_fat": { "baseline": 11.8, "current": 10.4, "unit": "%", "delta": "-1.4" }
+    }
+  }
+}
+```
+
+---
+
 ## 5. Edge Cases & Failure Modes
 
 1. **Konflik Penugasan Program Berjalan (*Overlapping Active Programs*):**
@@ -460,6 +585,10 @@ erDiagram
    Jika atlet berstatus `RED` (< 60% atau ada cedera aktif), tombol *start* pada drill intensitas tinggi di `DAYS Member` menampilkan banner peringatan keselamatan agar atlet menunggu penyesuaian atau konfirmasi dari pelatih.
 5. **Rate Limiting Upload Media Video Drill:**
    Untuk menjaga biaya penyimpanan dan *bandwidth* S3/CDN, unggahan video demonstrasi drill dibatasi maksimal `50 MB` per file (format MP4/WebM terkompresi) dengan *rate limit* `20 request/menit` per akun pelatih.
+6. **ACWR Load Spike (> 1.5) & Data Histori < 28 Hari:**
+   Untuk atlet baru yang histori `Session-RPE`-nya belum mencapai 28 hari, status `acwr_zone` ditandai `CALIBRATING` agar tidak menghasilkan rasio semu. Jika data penuh 28 hari tersedia dan `acwr_ratio > 1.5`, sistem memblokir penugasan program baru berkategori intensitas tinggi (`target_rpe >= 8`) tanpa *override* eksplisit dari Head Coach.
+7. **Konsistensi Kalkulasi VO2Max Lintas Cabang:**
+   Aplikasi klien hanya mengirimkan `bleep_level` dan `bleep_shuttle` (atau skor Yo-Yo IR1); konversi ke `calculated_vo2max` dilakukan sepenuhnya di *backend* agar tidak terjadi perbedaan pembulatan atau rumus antar pelatih.
 
 ---
 
@@ -474,4 +603,4 @@ erDiagram
 
 ## Navigasi Modul & Fitur
 
-[← FR-08: Payment Gateway & Commerce](FR-08-payment-gateway-and-commerce-engine.md) | [Ikhtisar Sistem](../00-overview.md) | [Roadmap Produk →](../03-roadmap.md)
+[← FR-08: Payment Gateway & Commerce](FR-08-payment-gateway-and-commerce-engine.md) | [Ikhtisar Sistem](../00-overview.md) | [Silabus Atlet Prestasi](../04-prestasi-training-syllabus.md) | [Roadmap Produk →](../03-roadmap.md)
