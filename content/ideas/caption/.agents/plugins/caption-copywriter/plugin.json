@@ -1,8 +1,8 @@
 {
   "name": "caption-copywriter",
   "displayName": "Caption Copywriter Agent",
-  "version": "1.2.0",
-  "description": "Suite agent & 8 skill copywriting konversi: pembuatan caption multivariasi, audit & optimasi draf, storyboard carousel, script video pendek, produksi video animasi singkat (setting caption & voiceover), funnel WhatsApp, kampanye launch/UI refresh, serta sinkronisasi teks pada gambar aset.",
+  "version": "1.3.0",
+  "description": "Suite agent & 9 skill copywriting konversi serta kemitraan dojang: pembuatan caption multivariasi, audit & optimasi draf, storyboard carousel, script video pendek, produksi video animasi singkat (setting caption & voiceover), funnel WhatsApp, kampanye launch/UI refresh, sinkronisasi teks pada gambar aset, serta penyusunan proposal penawaran pendirian dojang.",
   "author": "DAYS Content & System Engineering",
   "suggestedPrompts": [
     "Buatkan konsep video animasi singkat 45 detik untuk penyegaran tampilan DAYS lengkap dengan setting caption layar, setting voiceover, dan caption postingan (WA 08159164543).",

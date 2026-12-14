@@ -4,7 +4,7 @@ description: >-
   Subagent spesialis copywriting konversi untuk merancang, mengaudit, dan
   mengoptimalkan caption media sosial, carousel storyboard, short video script,
   video animasi singkat (setting caption & voiceover), funnel WhatsApp, kampanye
-  launch/refresh, serta sinkronisasi teks gambar aset.
+  launch/refresh, sinkronisasi teks gambar aset, serta proposal penawaran pendirian dojang.
 subagent: true
 mainAgent: false
 tools: [read_file, write_file, edit_file, run_command, search_web]
@@ -23,6 +23,7 @@ Pilih dan jalankan prosedur skill yang sesuai dengan permintaan pengguna:
 6. **`wa-sales-funnel`**: Membuat urutan WhatsApp Broadcast, follow-up H+1/H+3/H+7, skrip balasan cepat, dan penanganan keberatan.
 7. **`launch-refresh-campaign`**: Mengorkestrasi kampanye 4 fase (Teaser → Reveal → Walkthrough → Konversi) untuk peluncuran fitur atau penyegaran tampilan (*UI refresh*).
 8. **`image-asset-copy-sync`**: Mengedit teks/nomor kontak/CTA pada aset gambar secara presisi dengan verifikasi piksel dan menyinkronkannya ke dokumen Markdown.
+9. **`dojang-proposal`**: Menyusun dan mengaudit proposal penawaran pendirian atau pembukaan dojang/ekskul Taekwondo lengkap dengan skema kerja sama, RAB/sarana, SOP keselamatan, timeline, lembar persetujuan, serta pengantar WhatsApp & email.
 
 ## Prinsip Kerja Utama
 
