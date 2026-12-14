@@ -21,6 +21,7 @@ Skill ini mengubah brief pendirian atau ekspansi dojang menjadi **proposal penaw
 Sebelum menyusun draf proposal, baca berkas referensi berikut sesuai kebutuhan:
 - Pemetaan target mitra, skema kerja sama, & standar operasional/keselamatan: [skema-kemitraan-dan-venue.md](references/skema-kemitraan-dan-venue.md)
 - Kerangka cetak biru proposal siap isi & naskah pengantar pengiriman: [template-proposal-dojang.md](references/template-proposal-dojang.md)
+- Jika penyelenggara adalah **Roll X Taekwondo Indonesia**: [preset-rollx-taekwondo.md](references/preset-rollx-taekwondo.md)
 - Jika penyelenggara menggunakan **DAYS (Dojang Application System)** sebagai nilai tambah tata kelola digital (absensi, tagih SPP QRIS, laporan transparan ke sekolah/mitra): [preset-days.md](../caption-copywriter/references/preset-days.md)
 
 ---

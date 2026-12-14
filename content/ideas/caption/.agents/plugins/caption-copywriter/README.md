@@ -20,7 +20,7 @@ Plugin lokal workspace untuk mengubah Antigravity menjadi **Caption Copywriter A
 
 - `skills/<nama-skill>/SKILL.md`: Instruksi prosedur masing-masing skill.
 - `skills/caption-copywriter/references/`: Bank formula & hook (`frameworks-and-hooks.md`), playbook platform (`platform-playbooks.md`), dan preset DAYS (`preset-days.md`).
-- `skills/dojang-proposal/references/`: Pemetaan segmen venue, skema kerja sama & SOP keselamatan (`skema-kemitraan-dan-venue.md`), serta cetak biru proposal & naskah pengantar (`template-proposal-dojang.md`).
+- `skills/dojang-proposal/references/`: Pemetaan segmen venue, skema kerja sama & SOP keselamatan (`skema-kemitraan-dan-venue.md`), cetak biru proposal & naskah pengantar (`template-proposal-dojang.md`), serta preset tim pelatih Roll X Taekwondo Indonesia (`preset-rollx-taekwondo.md`).
 - `agents/caption-copywriter.md`: Definisi subagent spesialis copywriting konversi.
 - `rules/AGENTS.md`: Aturan kualitas penulisan caption saat plugin aktif.
 
