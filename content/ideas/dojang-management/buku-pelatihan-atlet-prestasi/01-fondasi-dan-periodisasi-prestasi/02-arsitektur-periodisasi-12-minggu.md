@@ -23,6 +23,15 @@ flowchart LR
     PCP --> TPR["🎯 Fase 4: Tapering (Minggu 11–12)<br/>Peak & Weight Management<br/>• Volume Turun 40–60% | Sharpness<br/>• Target RPE: 4–5"]
 ```
 
+> [!NOTE]
+> **Catatan Keterangan Nomenklatur Diagram:**
+> - **GPP (*General Preparation Phase*):** Fase persiapan umum untuk membangun fondasi aerobik, mobilitas, dan mekanik teknik dasar.
+> - **SPP (*Specific Preparation Phase*):** Fase persiapan khusus untuk kecepatan reaksi, *power* eksplosif, dan sensitivitas sensor **PSS** (*Protector and Scoring System* — pelindung elektronik penghitung poin).
+> - **PCP (*Pre-Competition Phase*):** Fase pra-kompetisi dengan intensitas puncak melalui simulasi partai **3×2 Menit** (*Best-of-3*) dan situasi **Golden Point** (poin penentu kemenangan saat skor imbang).
+> - **Tapering (*Peak & Weight Management*):** Pengurangan volume latihan 40–60% menjelang tanding untuk memaksimalkan **Sharpness** (ketajaman & kecepatan refleks tanpa kelelahan otot) sekaligus menstabilkan berat badan masuk kelas tanding.
+> - **Target RPE (*Rating of Perceived Exertion*):** Skala intensitas kelelahan subjektif atlet dari `1` (sangat ringan) sampai `10` (maksimal).
+> - **S&C (*Strength & Conditioning*) / CNS (*Central Nervous System*):** Latihan penguatan fisik spesifik beladiri serta pemeliharaan kesegaran sistem saraf pusat agar waktu reaksi tidak melambat.
+
 ### Karakteristik & Fokus Tiap Fase
 
 | Fase | Rentang Waktu | Fokus Utama Kyorugi & Poomsae | Fokus Kondisi Fisik (S&C) | Titik Tes Biomotor |

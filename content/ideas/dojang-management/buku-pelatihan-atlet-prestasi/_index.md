@@ -54,16 +54,26 @@ Buku ini disusun sebagai panduan operasional lapangan bagi **Pelatih Kepala (*He
 
 ---
 
-## Glosarium Singkat Istilah
+## Glosarium Singkat Istilah & Nomenklatur
 
-| Istilah | Definisi Operasional |
-| :--- | :--- |
-| **PSS (*Protector and Scoring System*)** | Sistem pelindung badan dan kepala elektronik yang mencatat poin berdasarkan ambang batas tekanan tendangan/pukulan. |
-| **RPE (*Rating of Perceived Exertion*)** | Skala subjektif intensitas latihan 1–10 yang dilaporkan atlet setelah sesi selesai (*Session-RPE*). |
-| **AU (*Arbitrary Units*)** | Satuan beban latihan internal hasil perkalian `Durasi Latihan (menit) × Session-RPE`. |
-| **ACWR (*Acute:Chronic Workload Ratio*)** | Rasio beban latihan 7 hari terakhir (*acute*) dibagi rata-rata beban 28 hari (*chronic*) untuk mendeteksi risiko cedera *overtraining*. |
-| **Readiness 5P** | Skor kesiapan harian (0–100%) berbasis 5 parameter: Tidur, Energi, Nyeri Otot, Stres, dan Kesiapan Mental. |
-| **FSKT (*Frequency Speed of Kick Test*)** | Tes spesifik Taekwondo untuk mengukur frekuensi kecepatan tendangan *dollyo chagi* dalam 10 detik dan indeks penurunannya pada 5 set beruntun. |
+> [!NOTE]
+> **Konvensi Kode Modul:** `KYO-01..05` (Kyorugi Prestasi) · `POO-01..05` (Poomsae Prestasi) · `PHY-01..05` (Fisik & *Strength Conditioning*) · `BIO-01..07` (Tes Parameter Biomotor) · `REC-01..02` (Pemulihan / Rehab).
+
+| Nomenklatur / Istilah | Kepanjangan / Arti | Keterangan Operasional |
+| :--- | :--- | :--- |
+| **GPP** | *General Preparation Phase* | Fase persiapan umum (Minggu 1–4): membangun fondasi aerobik, mobilitas, dan mekanik teknik dasar. |
+| **SPP** | *Specific Preparation Phase* | Fase persiapan khusus (Minggu 5–8): melatih kecepatan reaksi, daya ledak spesifik, dan pemicu sensor PSS. |
+| **PCP** | *Pre-Competition Phase* | Fase pra-kompetisi (Minggu 9–10): simulasi pertandingan nyata *Best-of-3* dan situasi *Golden Point*. |
+| **Tapering** | Fase Penurunan Volume Pra-Tanding | Minggu 11–12: volume turun 40–60% untuk menjaga **Sharpness** (ketajaman refleks) & manajemen berat badan menuju puncak performa. |
+| **PSS** | *Protector and Scoring System* | Pelindung badan dan kepala elektronik berbasis sensor tekanan yang mencatat poin otomatis pada pertandingan *Kyorugi*. |
+| **RPE** | *Rating of Perceived Exertion* | Skala subjektif intensitas latihan `1–10` yang dilaporkan atlet setelah sesi selesai (*Session-RPE*). |
+| **AU** | *Arbitrary Units* | Satuan beban latihan internal hasil perkalian `Durasi Latihan (menit) × Session-RPE`. |
+| **ACWR** | *Acute:Chronic Workload Ratio* | Rasio beban 7 hari terakhir (*acute*) dibagi rata-rata beban 28 hari (*chronic*); zona aman `0.8–1.3`, risiko lonjakan jika `> 1.5`. |
+| **Readiness 5P** | Kesiapan 5 Parameter Harian | Skor kesiapan pagi (0–100%) berbasis 5 indikator: Tidur, Energi, Nyeri Otot, Stres, dan Kesiapan Mental. |
+| **FSKT** | *Frequency Speed of Kick Test* | Tes spesifik Taekwondo untuk mengukur frekuensi kecepatan tendangan *dollyo chagi* dalam 10 detik dan penurunannya pada 5 set beruntun. |
+| **VO2Max** | *Maximal Oxygen Uptake* | Kapasitas maksimal tubuh menyerap dan menggunakan oksigen (`ml/kg/min`), diukur via *Bleep Test* atau *Yo-Yo IR1*. |
+| **RHR** | *Resting Heart Rate* | Denyut nadi istirahat pagi hari (`bpm`) sebagai indikator pemulihan saraf otonom dan kelelahan berlebih. |
+| **CNS & SSC** | *Central Nervous System* & *Stretch-Shortening Cycle* | Sistem saraf pusat (penentu kecepatan reaksi) & siklus regang-pendek otot (penentu daya ledak *plyometric*). |
 
 ---
 

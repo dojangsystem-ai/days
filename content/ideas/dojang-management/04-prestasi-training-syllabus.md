@@ -30,6 +30,18 @@ flowchart LR
     PCP --> TPR["🎯 Fase 4: Tapering (Minggu 11–12)<br/>Peak & Weight Management<br/>• Volume Turun 40–60%<br/>• Sharpness & Rehidrasi Aman<br/>Target RPE: 4–5"]
 ```
 
+> [!NOTE]
+> **Catatan Keterangan Nomenklatur (Fase Periodisasi & Istilah Utama):**
+> - **GPP (*General Preparation Phase*):** Fase persiapan umum — membangun fondasi daya tahan aerobik (`VO2Max`), mobilitas sendi, kekuatan dasar, dan koreksi teknik sebelum intensitas dinaikkan.
+> - **SPP (*Specific Preparation Phase*):** Fase persiapan khusus — memfokuskan kecepatan reaksi, daya ledak tendangan, kombinasi taktik, dan pemicu sensor *PSS*.
+> - **PCP (*Pre-Competition Phase*):** Fase pra-kompetisi — simulasi pertandingan nyata (*sparring* 3×2 menit), manajemen skor, dan tekanan *Golden Point*.
+> - **Tapering (*Peak & Weight Management*):** Fase penurunan volume latihan (40–60%) menjelang hari pertandingan untuk memulihkan kelelahan saraf agar performa mencapai puncak (*peak*) sekaligus menjaga berat badan tetap masuk kelas tanding.
+> - **Target RPE (*Rating of Perceived Exertion*):** Skala usaha/kelelahan subjektif atlet dari `1` (sangat ringan) hingga `10` (maksimal) untuk mengontrol intensitas sesi.
+> - **PSS (*Protector and Scoring System*):** Pelindung badan dan kepala elektronik berbasis sensor tekanan yang mencatat poin otomatis pada pertandingan *Kyorugi*.
+> - **Sharpness:** Ketajaman gerak, kecepatan refleks, dan ledakan teknik jarak pendek pada fase akhir tanpa membuat otot kelelahan.
+> - **Golden Point:** Situasi penentuan kemenangan lewat satu poin bersih pertama ketika skor kedua atlet masih imbang di akhir ronde.
+> - **Kode Modul & Metrik:** `KYO` = Kyorugi · `POO` = Poomsae · `PHY` = Fisik / *Strength & Conditioning (S&C)* · `BIO` = Tes Biomotor · `REC` = Pemulihan/Rehab · `AU` (*Arbitrary Units*) = `Durasi (mnt) × RPE` · `ACWR` (*Acute:Chronic Workload Ratio*) = Rasio beban 7 hari ÷ rata-rata 28 hari (aman `0.8–1.3`) · `FSKT` = *Frequency Speed of Kick Test*.
+
 ---
 
 ## 2. Silabus 4 Pilar Pembinaan Prestasi
