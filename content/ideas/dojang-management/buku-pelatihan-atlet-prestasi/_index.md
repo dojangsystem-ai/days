@@ -10,7 +10,8 @@ status: "draft"
 
 # 🥋 Buku Panduan Pelatihan Atlet Prestasi Taekwondo
 
-> **Metodologi Terstruktur, Biomekanika Teknik, Kondisi Fisik, Tes Biomotor & Integrasi Sports Science Ekosistem DAYS**
+> **Metodologi Terstruktur, Biomekanika Teknik, Kondisi Fisik, Tes Biomotor & Integrasi Sports Science Ekosistem DAYS**  
+> 📄 **Versi PDF Siap Cetak / Unduh:** [buku-pelatihan-atlet-prestasi-days.pdf](assets/buku-pelatihan-atlet-prestasi-days.pdf)
 
 ---
 
